@@ -1,0 +1,415 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: #f9fafc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+    background: #ffffff;
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        text-align: center;
+        font-size: medium;
+    }
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #5f2cff;
+}
+
+.navbar a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+}
+
+.navbar a:hover {
+    color: #5f2cff;
+}
+
+
+/* Container */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 40px;
+}
+
+/* Hero */
+.hero {
+    text-align: center;
+    padding: 120px 40px;
+    background: linear-gradient(135deg, #450c70, #090724);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 300px;
+    margin-bottom: 15px;
+}  
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.btn {
+    margin-top: 30px;
+    display: inline-block;
+    padding: 14px 32px;
+    background: #ffd369;
+    color: #2c1515;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+}
+
+/* Section title */
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: #222;
+}
+
+/* Cards */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: linear-gradient(135deg, #450c70, #090724);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+    color: #fefefe;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #fefefe;
+}
+
+/* Pricing */
+.price {
+    font-size: 28px;
+    font-weight: 700;
+    margin: 15px 0;
+}
+
+/* Form */
+form {
+    max-width: 450px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #5f2cff;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.15s ease-in-out;
+    transform-origin: center;
+}
+
+button:hover{
+    background-color: #471cca;
+    transform: scale(1.05);    
+}
+
+/* ===== HERO SPLIT (INDEX) ===== */
+
+.hero-split {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    min-height: 100vh;
+}
+
+/* Left Side */
+.hero-left {
+    flex: 1;
+    text-align: left;
+}
+
+.hero-left h1 {
+    font-size: 42px;
+}
+
+.hero-left p {
+    margin-top: 15px;
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* Right Side */
+.hero-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    color: white;
+    max-width: 90%;
+    height: auto;
+    animation: float 4s ease-in-out infinite;
+}
+
+
+/* Animation (Optional, elegan) */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-12px); }
+    100% { transform: translateY(0px); }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-split {
+        flex-direction: column;
+        text-align: center;
+        padding-top: 100px;
+    }
+
+    .hero-left {
+        text-align: center;
+    }
+
+    .hero-right {
+        width: 200px;
+        margin-top: 60px;
+        font-size: smaller;
+    }
+
+    .hero-img {
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+}
+}
+
+h1.last {
+    font-size: 10vh;
+}
+
+/* ===== RESET & GLOBAL ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+body {
+    background: #f9fafc;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #ffffff;
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.logo {
+    font-size: 22px;
+    font-weight: 700;
+    color: #5f2cff;
+}
+
+.navbar a {
+    margin-left: 25px;
+    text-decoration: none;
+    color: #555;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.navbar a:hover {
+    color: #5f2cff;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+
+/* ===== HERO ===== */
+.hero {
+    text-align: center;
+    padding: 100px 40px;
+    background: linear-gradient(135deg, #450c70, #090724);
+    color: white;
+}
+
+.hero-small {
+    padding: 80px 40px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+/* ===== CONTAINER ===== */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 40px;
+}
+
+/* ===== SECTION TITLE ===== */
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    font-size: 32px;
+    color: #222;
+}
+
+/* ===== GRID ===== */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* ===== CARD ===== */
+.card {
+    background: linear-gradient(135deg, #450c70, #090724);
+    padding: 30px;
+    border-radius: 14px;
+    color: #ffffff;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.25);
+}
+
+.card p {
+    font-size: 14px;
+    opacity: 0.9;
+    color: #ffd369;
+    text-shadow: 0 0 8px rgba(255, 211, 105, 0.6);
+
+}
+
+/* ===== MATERI ACTION ===== */
+.materi-action {
+    margin-top: 25px;
+    display: flex;
+    gap: 12px;
+}
+
+.btn-view,
+.btn-download {
+    flex: 1;
+    text-align: center;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease-in-out;
+}
+
+/* View Button */
+.btn-view {
+    background: rgba(255,255,255,0.15);
+    color: #ffffff;
+    border: 1px solid rgba(255,255,255,0.3);
+}
+
+.btn-view:hover {
+    background: rgba(255,255,255,0.25);
+}
+
+/* Download Button */
+.btn-download {
+    background: #ffd369;
+    color: #2c1515;
+}
+
+.btn-download:hover {
+    background: #f2c144;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #1e1e2f;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 80px;
+}
+
+
+/* Footer */
+footer {
+    background: #1e1e2f;
+    color: #aaa;
+    text-align: center;
+    padding: 20px;
+    margin-top: 80px;
+}
